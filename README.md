@@ -1,5 +1,10 @@
 # Alfonso Bravo · Web y asistente de preguntas frecuentes
 
+Este proyecto es una web con un asistente de preguntas frecuentes que aparece en forma de una mascota animada. La idea es que puedas resolver dudas desde el propio sitio sin tener que buscar la información por todas las páginas.
+
+He separado los textos, las preguntas y la configuración del diseño para poder cambiar cosas sin tocar los componentes cada vez. Está hecho con Next.js y TypeScript y esta versión funciona en local sin necesitar una base de datos.
+
+
 Web con Next.js, TypeScript y Tailwind CSS que reúne una portada provisional y un widget flotante de preguntas frecuentes con mascota animada.
 
 El contenido, la configuración y los componentes están separados para editar textos y preguntas sin modificar la interfaz. Esta entrega funciona localmente y no requiere API ni base de datos.
