@@ -13,6 +13,10 @@ El contenido, la configuración y los componentes están separados para editar t
 
 ---
 
+## Por dónde empezaría
+
+Lo primero que probaría es abrir la mascota desde el botón flotante, elegir una pregunta y volver a cerrar el widget. Si quieres reutilizar el proyecto para otra web, empezaría cambiando el contenido de las preguntas y los textos de la portada. Las animaciones y el diseño del widget se editan por separado.
+
 ## Puesta en marcha
 
 Requiere Node.js 20.9 o superior (22.18 o superior para las pruebas).
