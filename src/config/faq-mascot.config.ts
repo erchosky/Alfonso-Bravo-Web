@@ -17,7 +17,7 @@ const resting: readonly MascotBeat[] = [
 ];
 
 export const faqMascotConfig = {
-  image: "/images/faq-familiar-top-hat.png",
+  image: "/images/faq-familiar-top-hat.webp",
   /** Una consulta local rápida no debe aparentar que el personaje está pensando. */
   loadingDelay: 200,
   sequences: {

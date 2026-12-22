@@ -18,7 +18,7 @@ El widget sigue usando datos locales. No se añade una IA, una API, una demora a
 
 ## Dónde cambiar cada cosa
 
-- **Dibujo:** `public/images/faq-familiar-top-hat.png`. Atlas transparente de 1536 × 1024 px, con seis celdas de 512 × 512. Orden: neutral, parpadeo, mirada izquierda, mirada derecha, saludo, pensativo. Las miradas quedan disponibles en el arte, pero no se disparan al azar.
+- **Dibujo:** `public/images/faq-familiar-top-hat.webp`. Atlas transparente de 1536 × 1024 px, con seis celdas de 512 × 512. Orden: neutral, parpadeo, mirada izquierda, mirada derecha, saludo, pensativo. Las miradas quedan disponibles en el arte, pero no se disparan al azar.
 - **Ritmo y comportamientos:** `src/config/faq-mascot.config.ts`. Cada modo tiene una introducción puntual y un ciclo de reposo. Los tiempos se expresan en milisegundos.
 - **Reproducción y pausa:** `src/components/faq-widget/hooks/use-mascot-animation.ts`. Cancela los temporizadores al ocultarse o desmontarse; no vuelve a saludar por cada vuelta del ciclo.
 - **Componente visual:** `src/components/faq-widget/ui/FAQMascot.tsx`.
